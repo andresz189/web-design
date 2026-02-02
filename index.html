@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="light">
+
+<!-- ============================================================
+     NAVIGATION
+     ============================================================ -->
+<nav>
+  <!-- ✏️ Edit your logo / name here -->
+  <a href="#" class="nav-logo">ANDREEA<span>SZEKELY</span></a>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Skills</a></li>
+    <li><a href="#projects">Work</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+  <div style="display:flex; align-items:center; gap:14px;">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme"><img src="img/sun.png" alt="Toggle theme"></button>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+
+    <!-- ✏️ Edit your title / role tag here -->
+    <div class="hero-tag">Web Designer</div>
+
+    <!-- ✏️ Edit your headline here. Use <span class="accent"> for colored words. -->
+    <h1>Crafting digital<br><span class="accent">experiences</span><br>that matter.</h1>
+
+    <!-- ✏️ Edit your short bio / tagline here -->
+    <p class="hero-sub">I design and build clean, memorable websites — turning ideas into interactive experiences people love to use.</p>
+
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View My Work →</a>
+      <a href="#contact"  class="btn btn-outline">Get In Touch</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT
+     ============================================================ -->
+<section id="about">
+  <div class="about-grid">
+
+    <div class="about-image-wrap reveal">
+      <!-- ✏️ Replace this placeholder with: <img src="your-photo.jpg" alt="Your Name" style="border-radius: var(--radius);"> -->
+      <div class="about-image-box">Your Photo</div>
+    </div>
+
+    <div class="about-text reveal" style="transition-delay: 0.15s;">
+      <div class="section-label">About Me</div>
+
+      <!-- ✏️ Edit your name in the heading -->
+      <h2 class="section-title">Hi, I'm<br>Andreea Szekely.</h2>
+
+      <!-- ✏️ Edit your bio paragraphs here -->
+      <p style="margin-top: 24px;">I'm a passionate web designer with a focus on creating beautiful, functional digital products. I believe great design is where aesthetics meet usability.</p>
+      <p>Based in Montreal, I work with startups and individuals to bring their visions to life — from concept to a polished, responsive website.</p>
+
+      <!-- ✏️ Edit your stats: numbers + labels -->
+      <div class="stats">
+        <div class="stat-item">
+          <div class="stat-number">2+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">10+</div>
+          <div class="stat-label">Projects Done</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">10+</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVICES / SKILLS
+     ============================================================ -->
+<section id="services" style="background: var(--bg-secondary); transition: background 0.4s;">
+  <div style="max-width: var(--max-width); margin: 0 auto;">
+    <div class="reveal">
+      <div class="section-label">What I Do</div>
+      <h2 class="section-title">Skills &amp;<br>Services</h2>
+    </div>
+  </div>
+
+  <!-- ✏️ Add or remove .service-card blocks to change your skills list -->
+  <div class="services-grid">
+
+    <div class="service-card reveal" style="transition-delay: 0s;">
+      <div class="service-icon"><img src="img/paintbrush.png" alt="UI/UX Design"></div>
+      <h3>UI / UX Design</h3>
+      <p>Wireframes, prototypes, and high-fidelity designs that prioritize user experience and visual clarity.</p>
+    </div>
+
+    <div class="service-card reveal" style="transition-delay: 0.1s;">
+      <div class="service-icon"><img src="img/coding.png" alt="Web Development"></div>
+      <h3>Web Development</h3>
+      <p>Clean, responsive front-end code using HTML, CSS, and modern JavaScript frameworks.</p>
+    </div>
+
+    <div class="service-card reveal" style="transition-delay: 0.2s;">
+      <div class="service-icon"><img src="img/responsive.png" alt="Responsive Design"></div>
+      <h3>Responsive Design</h3>
+      <p>Pixel-perfect layouts that adapt beautifully across desktops, tablets, and mobile devices.</p>
+    </div>
+
+    <div class="service-card reveal" style="transition-delay: 0.3s;">
+      <div class="service-icon"><img src="img/work-process.png" alt="Performance"></div>
+      <h3>Performance</h3>
+      <p>Optimized code and assets for lightning-fast load times and smooth user interactions.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     PROJECTS / WORK
+     ============================================================ -->
+<section id="projects">
+  <div class="projects-header reveal">
+    <div>
+      <div class="section-label">Selected Work</div>
+      <h2 class="section-title">Projects</h2>
+    </div>
+    <a href="#" class="btn btn-outline" style="align-self: flex-end;">View All →</a>
+  </div>
+
+  <!-- ✏️ Edit project cards: titles, descriptions, tags, and swap thumbnails for <img> tags -->
+  <div class="projects-grid">
+
+    <!-- Featured (tall) card — spans both rows on desktop -->
+    <div class="project-card featured reveal">
+      <!-- ✏️ Replace with: <img src="project1.jpg" alt="Luxe Shop" class="project-thumb" style="aspect-ratio:4/3;"> -->
+      <div class="project-thumb" style="aspect-ratio: 4/3;">Project Thumbnail</div>
+      <div class="project-info">
+        <span class="project-tag">E-Commerce · 2024</span>
+        <h3>Luxe Shop Redesign</h3>
+        <p>A full brand identity and e-commerce website redesign for a high-end fashion boutique. Increased conversion rate by 40%.</p>
+        <a href="#" class="project-link">Case Study →</a>
+      </div>
+    </div>
+
+    <!-- Side card 1 -->
+    <div class="project-card reveal" style="transition-delay: 0.1s;">
+      <!-- ✏️ Replace with: <img src="project2.jpg" alt="Startup Launch" class="project-thumb"> -->
+      <div class="project-thumb">Project Thumbnail</div>
+      <div class="project-info">
+        <span class="project-tag">Landing Page · 2024</span>
+        <h3>Startup Launch Page</h3>
+        <p>Animated marketing page for a SaaS startup's product launch.</p>
+        <a href="#" class="project-link">Case Study →</a>
+      </div>
+    </div>
+
+    <!-- Side card 2 -->
+    <div class="project-card reveal" style="transition-delay: 0.2s;">
+      <!-- ✏️ Replace with: <img src="project3.jpg" alt="Creative Agency" class="project-thumb"> -->
+      <div class="project-thumb">Project Thumbnail</div>
+      <div class="project-info">
+        <span class="project-tag">Portfolio · 2024</span>
+        <h3>Creative Agency Site</h3>
+        <p>A sleek, editorial-style website for a small creative agency showcasing photography and branding.</p>
+        <a href="#" class="project-link">Case Study →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT / CTA
+     ============================================================ -->
+<section id="contact" style="padding-top: 40px;">
+  <div class="contact-banner reveal">
+    <div class="section-label">Let's Connect</div>
+
+    <!-- ✏️ Edit your CTA headline -->
+    <h2 class="section-title">Ready to build<br>something great?</h2>
+    <p>I'm currently available for freelance projects. Let's create something amazing together.</p>
+
+    <div class="hero-cta">
+      <!-- ✏️ Update mailto: with your actual email address -->
+      <a href="mailto:you@email.com" class="btn btn-primary">Start a Conversation →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <!-- ✏️ Edit copyright text and social links -->
+  <p>&copy; 2026 Andreea Szekely. All rights reserved.</p>
+  <div class="footer-links">
+    <a href="#">LinkedIn</a>
+    <a href="#">Dribbble</a>
+    <a href="#">GitHub</a>
+    <a href="#">Twitter</a>
+  </div>
+</footer>
+
+<!-- JavaScript (loaded at end of body so DOM is ready) -->
+<script src="script.js"></script>
+
+</body>
+</html>
